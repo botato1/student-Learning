@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>내 소개 페이지</title>
+  <style>
+    body {
+      background-color: #fff4e6;
+      color: #333333;
+      font-family: sans-serif;
+      text-align: center;
+      padding-top: 80px;
+    }
+    h1 {
+      color: #d9480f;
+    }
+    button {
+      background-color: #d9480f;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e8590c;
+    }
+  </style>
+</head>
+<body>
+  <h1>강해린</h1>
+  <p>학번: 202610543</p>
+  <p id="message">한마디: 빠르게 배우고 적응하겠습니다!</p>
+  <button id="myButton">더보기</button>
+</body>
+
+  <script>
+    const button = document.getElementById("myButton");
+    const message = document.getElementById("message");
+
+    button.addEventListener("click", function () {
+      message.textContent = "잘 부탁드립니다!!";
+      message.style.color = "#1c7ed6";
+      document.body.style.backgroundColor = "#e7f5ff";
+    });
+  </script>
+</body>
+</html>
