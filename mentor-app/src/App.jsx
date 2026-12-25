@@ -17,6 +17,7 @@ function App() {
         const res = await fetch(
           `${URL}?serviceKey=${encodeURIComponent(KEY)}&page=1&perPage=9&returnType=json`
         );
+        if (!res.ok) throw new Error(res.status);
         const data = await res.json();
         console.log(data);
         setItems(data.data || []);
